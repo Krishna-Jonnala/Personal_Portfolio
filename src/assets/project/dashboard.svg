@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="12" fill="url(#bgGrad)"/>
+  
+  <!-- Browser Chrome Top Bar -->
+  <rect width="800" height="35" rx="12" fill="#0B0F19"/>
+  <!-- Window buttons -->
+  <circle cx="20" cy="17" r="6" fill="#EF4444"/>
+  <circle cx="40" cy="17" r="6" fill="#F59E0B"/>
+  <circle cx="60" cy="17" r="6" fill="#10B981"/>
+  <!-- URL Bar -->
+  <rect x="100" y="7" width="600" height="20" rx="10" fill="#1E293B"/>
+  <text x="120" y="21" font-family="sans-serif" font-size="10" fill="#94A3B8">https://hms-portal.sjk.dev/dashboard</text>
+
+  <!-- SIDEBAR (left, width 180) -->
+  <rect x="0" y="35" width="180" height="465" fill="#0B0F19" opacity="0.9"/>
+  <!-- Logo -->
+  <rect x="20" y="55" width="24" height="24" rx="6" fill="#8B5CF6"/>
+  <path d="M 28 67 L 36 67 M 32 63 L 32 71" stroke="white" stroke-width="2"/>
+  <text x="52" y="72" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">HMS Portal</text>
+  
+  <!-- Sidebar Links -->
+  <rect x="10" y="100" width="160" height="32" rx="6" fill="#1E293B"/>
+  <circle cx="25" cy="116" r="4" fill="#8B5CF6"/>
+  <text x="40" y="120" font-family="sans-serif" font-size="11" font-weight="bold" fill="white">Dashboard</text>
+  
+  <circle cx="25" cy="156" r="4" fill="#64748B"/>
+  <text x="40" y="160" font-family="sans-serif" font-size="11" fill="#94A3B8">Doctor Management</text>
+  
+  <circle cx="25" cy="196" r="4" fill="#64748B"/>
+  <text x="40" y="200" font-family="sans-serif" font-size="11" fill="#94A3B8">Patient Records</text>
+
+  <circle cx="25" cy="236" r="4" fill="#64748B"/>
+  <text x="40" y="240" font-family="sans-serif" font-size="11" fill="#94A3B8">Appointments</text>
+
+  <circle cx="25" cy="276" r="4" fill="#64748B"/>
+  <text x="40" y="280" font-family="sans-serif" font-size="11" fill="#94A3B8">Billing & Payments</text>
+
+  <!-- TOP BAR (width rest) -->
+  <rect x="180" y="35" width="620" height="50" fill="#0B0F19" opacity="0.4"/>
+  <text x="200" y="66" font-family="sans-serif" font-size="16" font-weight="bold" fill="white">Dashboard Overview</text>
+  <rect x="680" y="47" width="26" height="26" rx="13" fill="#8B5CF6"/>
+  <text x="693" y="63" font-family="sans-serif" font-size="10" font-weight="bold" fill="white" text-anchor="middle">A</text>
+  <text x="600" y="62" font-family="sans-serif" font-size="11" fill="#94A3B8">Welcome, Admin</text>
+
+  <!-- MAIN VIEW - Grid of cards -->
+  
+  <!-- Stats Cards (4 items) -->
+  <!-- Card 1: Total Patients -->
+  <rect x="200" y="105" width="135" height="75" rx="8" fill="#1E293B" opacity="0.6" stroke="rgba(255,255,255,0.05)"/>
+  <text x="215" y="127" font-family="sans-serif" font-size="10" fill="#94A3B8" font-weight="bold">TOTAL PATIENTS</text>
+  <text x="215" y="157" font-family="sans-serif" font-size="22" fill="white" font-weight="bold">1,248</text>
+  
+  <!-- Card 2: Today's Appointments -->
+  <rect x="350" y="105" width="135" height="75" rx="8" fill="#1E293B" opacity="0.6" stroke="rgba(255,255,255,0.05)"/>
+  <text x="365" y="127" font-family="sans-serif" font-size="10" fill="#94A3B8" font-weight="bold">TODAY'S APPT</text>
+  <text x="365" y="157" font-family="sans-serif" font-size="22" fill="#8B5CF6" font-weight="bold">42</text>
+  
+  <!-- Card 3: Active Doctors -->
+  <rect x="500" y="105" width="135" height="75" rx="8" fill="#1E293B" opacity="0.6" stroke="rgba(255,255,255,0.05)"/>
+  <text x="515" y="127" font-family="sans-serif" font-size="10" fill="#94A3B8" font-weight="bold">ACTIVE DOCTORS</text>
+  <text x="515" y="157" font-family="sans-serif" font-size="22" fill="#06B6D4" font-weight="bold">18</text>
+
+  <!-- Card 4: Monthly Revenue -->
+  <rect x="650" y="105" width="135" height="75" rx="8" fill="#1E293B" opacity="0.6" stroke="rgba(255,255,255,0.05)"/>
+  <text x="665" y="127" font-family="sans-serif" font-size="10" fill="#94A3B8" font-weight="bold">MONTHLY REV</text>
+  <text x="665" y="157" font-family="sans-serif" font-size="20" fill="white" font-weight="bold">$12,450</text>
+
+  <!-- Analytics Line Graph Card -->
+  <rect x="200" y="200" width="585" height="270" rx="8" fill="#1E293B" opacity="0.6" stroke="rgba(255,255,255,0.05)"/>
+  <text x="220" y="228" font-family="sans-serif" font-size="13" fill="white" font-weight="bold">Patient Analytics (Weekly Flow)</text>
+  
+  <!-- Graph Plotting area -->
+  <!-- Grid Lines -->
+  <line x1="230" y1="260" x2="750" y2="260" stroke="#334155" stroke-dasharray="4"/>
+  <line x1="230" y1="310" x2="750" y2="310" stroke="#334155" stroke-dasharray="4"/>
+  <line x1="230" y1="360" x2="750" y2="360" stroke="#334155" stroke-dasharray="4"/>
+  <line x1="230" y1="410" x2="750" y2="410" stroke="#334155" stroke-dasharray="4"/>
+  
+  <!-- Area fill -->
+  <path d="M 230,410 Q 300,320 380,350 T 550,280 T 680,250 L 750,300 L 750,410 L 230,410 Z" fill="url(#purpleGrad)"/>
+  
+  <!-- Line path -->
+  <path d="M 230,410 Q 300,320 380,350 T 550,280 T 680,250 L 750,300" fill="none" stroke="#8B5CF6" stroke-width="3"/>
+  
+  <!-- Axis Labels -->
+  <text x="230" y="435" font-family="sans-serif" font-size="10" fill="#64748B">Mon</text>
+  <text x="315" y="435" font-family="sans-serif" font-size="10" fill="#64748B">Tue</text>
+  <text x="400" y="435" font-family="sans-serif" font-size="10" fill="#64748B">Wed</text>
+  <text x="485" y="435" font-family="sans-serif" font-size="10" fill="#64748B">Thu</text>
+  <text x="570" y="435" font-family="sans-serif" font-size="10" fill="#64748B">Fri</text>
+  <text x="655" y="435" font-family="sans-serif" font-size="10" fill="#64748B">Sat</text>
+  <text x="740" y="435" font-family="sans-serif" font-size="10" fill="#64748B">Sun</text>
+</svg>

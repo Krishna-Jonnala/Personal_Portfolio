@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="12" fill="url(#bgGrad)"/>
+  
+  <!-- Browser Chrome Top Bar -->
+  <rect width="800" height="35" rx="12" fill="#0B0F19"/>
+  <!-- Window buttons -->
+  <circle cx="20" cy="17" r="6" fill="#EF4444"/>
+  <circle cx="40" cy="17" r="6" fill="#F59E0B"/>
+  <circle cx="60" cy="17" r="6" fill="#10B981"/>
+  <!-- URL Bar -->
+  <rect x="100" y="7" width="600" height="20" rx="10" fill="#1E293B"/>
+  <text x="120" y="21" font-family="sans-serif" font-size="10" fill="#94A3B8">https://hms-portal.sjk.dev/billing</text>
+
+  <!-- SIDEBAR (left, width 180) -->
+  <rect x="0" y="35" width="180" height="465" fill="#0B0F19" opacity="0.9"/>
+  <!-- Logo -->
+  <rect x="20" y="55" width="24" height="24" rx="6" fill="#8B5CF6"/>
+  <path d="M 28 67 L 36 67 M 32 63 L 32 71" stroke="white" stroke-width="2"/>
+  <text x="52" y="72" font-family="sans-serif" font-size="14" font-weight="bold" fill="white">HMS Portal</text>
+  
+  <!-- Sidebar Links -->
+  <circle cx="25" cy="116" r="4" fill="#64748B"/>
+  <text x="40" y="120" font-family="sans-serif" font-size="11" fill="#94A3B8">Dashboard</text>
+  
+  <circle cx="25" cy="156" r="4" fill="#64748B"/>
+  <text x="40" y="160" font-family="sans-serif" font-size="11" fill="#94A3B8">Doctor Management</text>
+  
+  <circle cx="25" cy="196" r="4" fill="#64748B"/>
+  <text x="40" y="200" font-family="sans-serif" font-size="11" fill="#94A3B8">Patient Records</text>
+
+  <circle cx="25" cy="236" r="4" fill="#64748B"/>
+  <text x="40" y="240" font-family="sans-serif" font-size="11" fill="#94A3B8">Appointments</text>
+
+  <rect x="10" y="260" width="160" height="32" rx="6" fill="#1E293B"/>
+  <circle cx="25" cy="276" r="4" fill="#8B5CF6"/>
+  <text x="40" y="280" font-family="sans-serif" font-size="11" font-weight="bold" fill="white">Billing & Payments</text>
+
+  <!-- TOP BAR (width rest) -->
+  <rect x="180" y="35" width="620" height="50" fill="#0B0F19" opacity="0.4"/>
+  <text x="200" y="66" font-family="sans-serif" font-size="16" font-weight="bold" fill="white">Billing Operations</text>
+  <rect x="670" y="47" width="100" height="26" rx="6" fill="url(#purpleGrad)"/>
+  <text x="720" y="63" font-family="sans-serif" font-size="10" font-weight="bold" fill="white" text-anchor="middle">Create Invoice</text>
+
+  <!-- INVOICE LIST TABLE -->
+  <rect x="200" y="105" width="580" height="365" rx="8" fill="#1E293B" opacity="0.6" stroke="rgba(255,255,255,0.05)"/>
+  
+  <text x="220" y="132" font-family="sans-serif" font-size="13" font-weight="bold" fill="white">Recent Transactions</text>
+  
+  <!-- Table Header -->
+  <rect x="210" y="150" width="560" height="30" rx="4" fill="#0B0F19"/>
+  <text x="225" y="169" font-family="sans-serif" font-size="10" font-weight="bold" fill="#94A3B8">INVOICE ID</text>
+  <text x="320" y="169" font-family="sans-serif" font-size="10" font-weight="bold" fill="#94A3B8">PATIENT</text>
+  <text x="450" y="169" font-family="sans-serif" font-size="10" font-weight="bold" fill="#94A3B8">DATE</text>
+  <text x="540" y="169" font-family="sans-serif" font-size="10" font-weight="bold" fill="#94A3B8">AMOUNT</text>
+  <text x="650" y="169" font-family="sans-serif" font-size="10" font-weight="bold" fill="#94A3B8">METHOD</text>
+  <text x="720" y="169" font-family="sans-serif" font-size="10" font-weight="bold" fill="#94A3B8">STATUS</text>
+
+  <!-- Row 1 -->
+  <text x="225" y="202" font-family="sans-serif" font-size="10" fill="white">INV-89542</text>
+  <text x="320" y="202" font-family="sans-serif" font-size="10" fill="white" font-weight="600">Robert Downey</text>
+  <text x="450" y="202" font-family="sans-serif" font-size="10" fill="#94A3B8">2026-07-14</text>
+  <text x="540" y="202" font-family="sans-serif" font-size="10" fill="white" font-weight="bold">$350.00</text>
+  <text x="650" y="202" font-family="sans-serif" font-size="10" fill="#94A3B8">Credit Card</text>
+  <rect x="710" y="190" width="50" height="16" rx="8" fill="#065F46"/>
+  <text x="735" y="201" font-family="sans-serif" font-size="8" font-weight="bold" fill="#34D399" text-anchor="middle">Paid</text>
+  <line x1="210" y1="215" x2="770" y2="215" stroke="rgba(255,255,255,0.03)"/>
+
+  <!-- Row 2 -->
+  <text x="225" y="242" font-family="sans-serif" font-size="10" fill="white">INV-89543</text>
+  <text x="320" y="242" font-family="sans-serif" font-size="10" fill="white" font-weight="600">Emma Watson</text>
+  <text x="450" y="242" font-family="sans-serif" font-size="10" fill="#94A3B8">2026-07-14</text>
+  <text x="540" y="242" font-family="sans-serif" font-size="10" fill="white" font-weight="bold">$1,250.00</text>
+  <text x="650" y="242" font-family="sans-serif" font-size="10" fill="#94A3B8">Insurance</text>
+  <rect x="710" y="230" width="50" height="16" rx="8" fill="#78350F"/>
+  <text x="735" y="241" font-family="sans-serif" font-size="8" font-weight="bold" fill="#FBBF24" text-anchor="middle">Pending</text>
+  <line x1="210" y1="255" x2="770" y2="255" stroke="rgba(255,255,255,0.03)"/>
+
+  <!-- Row 3 -->
+  <text x="225" y="282" font-family="sans-serif" font-size="10" fill="white">INV-89544</text>
+  <text x="320" y="282" font-family="sans-serif" font-size="10" fill="white" font-weight="600">Chris Evans</text>
+  <text x="450" y="282" font-family="sans-serif" font-size="10" fill="#94A3B8">2026-07-13</text>
+  <text x="540" y="282" font-family="sans-serif" font-size="10" fill="white" font-weight="bold">$75.00</text>
+  <text x="650" y="282" font-family="sans-serif" font-size="10" fill="#94A3B8">Cash</text>
+  <rect x="710" y="270" width="50" height="16" rx="8" fill="#065F46"/>
+  <text x="735" y="281" font-family="sans-serif" font-size="8" font-weight="bold" fill="#34D399" text-anchor="middle">Paid</text>
+  <line x1="210" y1="295" x2="770" y2="295" stroke="rgba(255,255,255,0.03)"/>
+
+  <!-- Row 4 -->
+  <text x="225" y="322" font-family="sans-serif" font-size="10" fill="white">INV-89545</text>
+  <text x="320" y="322" font-family="sans-serif" font-size="10" fill="white" font-weight="600">Scarlett Johansson</text>
+  <text x="450" y="322" font-family="sans-serif" font-size="10" fill="#94A3B8">2026-07-13</text>
+  <text x="540" y="322" font-family="sans-serif" font-size="10" fill="white" font-weight="bold">$480.00</text>
+  <text x="650" y="322" font-family="sans-serif" font-size="10" fill="#94A3B8">Credit Card</text>
+  <rect x="710" y="310" width="50" height="16" rx="8" fill="#065F46"/>
+  <text x="735" y="321" font-family="sans-serif" font-size="8" font-weight="bold" fill="#34D399" text-anchor="middle">Paid</text>
+  <line x1="210" y1="335" x2="770" y2="335" stroke="rgba(255,255,255,0.03)"/>
+
+  <!-- Pagination footer -->
+  <text x="220" y="440" font-family="sans-serif" font-size="10" fill="#64748B">Showing 1-4 of 124 invoices</text>
+  <rect x="680" y="423" width="40" height="22" rx="4" fill="#0B0F19"/>
+  <text x="700" y="437" font-family="sans-serif" font-size="9" font-weight="bold" fill="white" text-anchor="middle">&lt;</text>
+  <rect x="730" y="423" width="40" height="22" rx="4" fill="#1E293B"/>
+  <text x="750" y="437" font-family="sans-serif" font-size="9" font-weight="bold" fill="white" text-anchor="middle">&gt;</text>
+</svg>
