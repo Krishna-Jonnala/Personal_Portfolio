@@ -13,8 +13,8 @@ export default function About() {
   const stats = [
     { label: "B.Tech Year", value: 3, suffix: "rd", desc: "Computer Science" },
     { label: "CGPA Score", value: 9.56, decimals: 2, desc: "Academic Standing" },
-    { label: "Completed Projects", value: 8, suffix: "+", desc: "Full Stack & Core" },
-    { label: "Algorithm Solved", value: 300, suffix: "+", desc: "LeetCode & HackerRank" },
+    { label: "Completed Projects", value: 2, desc: "Full Stack & Core" },
+    { label: "Algorithm Solved", value: 50, suffix: "+", desc: "LeetCode & HackerRank" },
   ];
 
   const focusAreas = [

@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { FaJava, FaHtml5, FaCss3Alt, FaPhp, FaDatabase, FaGitAlt, FaGithub, FaTerminal, FaCode, FaServer } from "react-icons/fa";
+import { FaJava, FaPython, FaHtml5, FaCss3Alt, FaPhp, FaDatabase, FaGitAlt, FaGithub, FaTerminal, FaCode, FaServer } from "react-icons/fa";
 import { TbBrandCpp, TbBrandVscode } from "react-icons/tb";
 import { SiC, SiMysql, SiXampp, SiLeetcode, SiHackerrank } from "react-icons/si";
 
@@ -17,6 +17,7 @@ export default function Skills() {
         { name: "C", icon: SiC, color: "text-blue-500" },
         { name: "C++", icon: TbBrandCpp, color: "text-cyan-500" },
         { name: "Java", icon: FaJava, color: "text-orange-500" },
+        { name: "Python", icon: FaPython, color: "text-yellow-400" },
       ]
     },
     {
